@@ -30,8 +30,8 @@ const detallesPokemon = async (text = "") => {
 
 //  Validadción de la función detallesPokemon;
 (async () => {
-  const onePokemon = await detallesPokemon("charizard"); // -> Muestra en consola la data del pokemon
-  // console.log(onePokemon);
+  const onePokemon = await detallesPokemon("charmeleon"); // -> Muestra en consola la data del pokemon
+  console.log(onePokemon);
 })();
 // Otras validacione
 
